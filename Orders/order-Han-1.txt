@@ -1,0 +1,21 @@
+Order Details:
+Created by: Han
+Parcel Size: Medium (30-60cm)
+Parcel Weight: 2.5kg
+Local/International: Local
+Middle-Mile Delivery Vehicle: Cargo Van
+Last-Mile Delivery Vehicle: Motorcycle
+
+Address Details
+Sender: 
+Han,
+Petaling Jaya, 46000, Selangor, Malaysia.
+0198765432
+
+Receiver: 
+Alice,
+Mid Valley, 59200, Kuala Lumpur, Malaysia.
+0134567890
+
+Price :RM50.0
+Order Created: 2026-03-06 09:30:00

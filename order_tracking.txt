@@ -1,0 +1,3 @@
+Nico-1,Status:Out for Delivery,Progress:75
+Han-1,Status:Processing,Progress:25
+Han-2,Status:Order Placed,Progress:10

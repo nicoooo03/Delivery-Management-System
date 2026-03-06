@@ -1,0 +1,21 @@
+Order Details:
+Created by: Han
+Parcel Size: Small (10-30cm)
+Parcel Weight: 1.0kg
+Local/International: International
+Middle-Mile Delivery Vehicle: Lorry
+Last-Mile Delivery Vehicle: Van
+
+Address Details
+Sender: 
+Han,
+Subang, 47500, Selangor, Malaysia.
+0198765432
+
+Receiver: 
+John,
+Sydney, 2000, NSW, Australia.
++61298765432
+
+Price :RM150.0
+Order Created: 2026-03-06 10:15:00
